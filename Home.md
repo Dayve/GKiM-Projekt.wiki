@@ -1,5 +1,5 @@
-###Wiki do projektu
-
+###Pseudo-Wiki do projektu
+***
 Linki do tutoriali:
 + SDL:
   * [LazyFoo](http://lazyfoo.net/tutorials/SDL/01_hello_SDL/index.php)
@@ -11,8 +11,8 @@ Linki do tutoriali:
   * [Simple Guide](http://rogerdudler.github.io/git-guide/)
 
 Jeśli masz pobranego SDL'a i zainstalowanego gcc i GNU Make to możesz po pobraniu całego repo skompilować kod jednym poleceniem:
-    make
+    `make`
 I uruchomić apkę:
-    ./app
+    `./app`
 
 Jeśli korzystasz z winshitu i np: Code::Blocks to w necie idzie znaleźć tutoriale jak to skonfigurować z SDL'em. Można też korzystać z make pod winshitem
