@@ -16,6 +16,7 @@ I uruchomić apkę:
     `./app`
 
 Jeśli korzystasz z winshitu i np: Code::Blocks to w necie idzie znaleźć tutoriale jak to skonfigurować z SDL'em. Można korzystać z make też pod winshitem.
+
 Oprócz tego, jeśli ktoś czegoś nie wie to wpisuje po angielsku w Google/na StackOverflow (jeszcze nie miałem problemu z kodem/konfiguracją, którego nie rozwiązałem w ten sposób). Komentarze w kodzie i nazwy zmiennych starałbym się pisać również po angielsku. Może się to wydawać niewygodne, ale zwiększa swobodę posługiwania się językiem i czasem wpadają nowe słówka, nie zmuszam, ale polecam.
 
 Welcome aboard<br/>
