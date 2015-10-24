@@ -15,7 +15,7 @@ Jeśli masz pobranego SFML'a i zainstalowanego g++ i GNU Make to możesz po pobr
     `make`,
 i uruchomić apkę:
     `make run`.
-Nie trzeba usuwać binarki (poprzez `make clean`) przed wrzuceniem commita, bo dodałem ignorowanie katalogu bin/ (do którego wrzucana jest tworzona binarka - patrz makefile). Gdyby nie to, binarka bez rozszerzenia byłaby wyświetlana jako dodany plik przez `git status`.
+Nie trzeba usuwać binarki (poprzez `make clean`) przed zrobieniem commita, bo dodałem ignorowanie katalogu bin/ (do którego wrzucana jest tworzona binarka - patrz makefile). Gdyby nie to, binarka bez rozszerzenia byłaby wyświetlana jako dodany plik przez `git status`.
 
 Jeśli korzystasz z winshitu i np: Code::Blocks to w necie idzie znaleźć tutoriale jak to skonfigurować z SFML'em. Można korzystać z make też pod winshitem.
 
