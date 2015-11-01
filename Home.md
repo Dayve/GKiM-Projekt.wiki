@@ -9,7 +9,7 @@
 **Jak skompilować projekt i dokładać swój kod?** _(SEKCJA DO DOKOŃCZENIA)_
 
 1. Instalujemy sobie narzędzia: 
-  * Linux:
+  * Linux (bazowany na Debianie, na innych istnieją odpowiedniki APT):
     - SFML: `sudo apt-get install libsfml-dev`
     - Git: `sudo apt-get install git`
     - GNU Make: `sudo apt-get install make`
