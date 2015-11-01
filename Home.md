@@ -7,8 +7,6 @@
 + [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
 
 **Układ plików i folderów na dysku:**
-
-Dodatkowe info w [Issue #4](https://github.com/Dayve/GKiM-Projekt/issues/4)
 ```
 GKim-Projekt
 ├── cmake_modules
@@ -37,6 +35,9 @@ GKim-Projekt
             └── main.cpp
 (output: tree)
 ```
+- **bin** _(nie uwzględniony w repo, dopisany w .gitignore)_  - Będzie zawierał pliki wygenerowane przez cmake i make (m.in. plik wykonywalny).
+- **data** _(nie uwzględniony w repo, dopisany w .gitignore)_ - Będzie zawierał pliki do przerobienia/wynikowe.
+- **src** - On i jego podfoldery będą zawierać kod (czy będzie potrzebny/sensowny układ "folder na klasę" nie jestem pewien, możliwe, że nie, ale nagłówkowych i źródłowych raczej nie ma sensu rozdzielać)
 
 **Jak skompilować projekt i dokładać swój kod?**
 
