@@ -7,6 +7,7 @@
 + [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
 
 **Układ plików i folderów na dysku:**
+
 Dodatkowe info w [Issue #4](https://github.com/Dayve/GKiM-Projekt/issues/4)
 ```
 GKim-Projekt
