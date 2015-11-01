@@ -8,7 +8,7 @@
 
 **Układ plików i folderów na dysku:**
 ```
-GKim-Projekt
+GKiM-Projekt
 ├── cmake_modules
 │   └── FindSFML.cmake
 ├── BMP to File
