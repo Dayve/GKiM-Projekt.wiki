@@ -6,7 +6,7 @@
 + [GNU Make](https://www.gnu.org/software/make/) - narzędzie wspomagające kompilację, tutaj jedynie pośrednie
 + [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
 
-**Jak skompilować projekt i dokładać swój kod?** _(SEKCJA DO DOKOŃCZENIA)_
+**Jak skompilować projekt i dokładać swój kod?**
 
 1. Instalujemy sobie narzędzia: 
   * Linux (bazowany na Debianie, na innych istnieją odpowiedniki APT):
