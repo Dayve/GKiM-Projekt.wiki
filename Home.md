@@ -1,10 +1,41 @@
 ###Wiki do projektu
 ***
-**Narzędzia**:
+**Narzędzia:**
 + [SFML](http://www.sfml-dev.org/index.php) (jedyne niezbędne z tej listy) - biblioteka graficzna pod C++
 + [Git](https://git-scm.com/) - system kontroli wersji, dobrze mieć aplikację konsolową, żeby nie musieć zmieniać plików przez serwis Github
 + [GNU Make](https://www.gnu.org/software/make/) - narzędzie wspomagające kompilację, tutaj jedynie pośrednie
 + [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
+
+**Układ plików i folderów na dysku:**
+Dodatkowe info w [Issue #4](https://github.com/Dayve/GKiM-Projekt/issues/4)
+```
+GKim-Projekt
+├── cmake_modules
+│   └── FindSFML.cmake
+├── BMP to File
+│   ├── bin
+│   ├── data
+│   │   └── testfile.bmp
+│   └── src
+│       ├── Class1
+│       │   ├── class1.cpp
+│       │   └── class1.hpp
+│       ├── CMakeLists.txt
+│       └── Main
+│           └── main.cpp
+└── File to BMP
+    ├── bin
+    ├── data
+    │   └── input.file
+    └── src
+        ├── Class2
+        │   ├── class2.cpp
+        │   └── class2.hpp
+        ├── CMakeLists.txt
+        └── Main
+            └── main.cpp
+(output: tree)
+```
 
 **Jak skompilować projekt i dokładać swój kod?**
 
@@ -27,9 +58,9 @@
     + [Tutorial na SFML-Dev](http://www.sfml-dev.org/tutorials/2.3/)
     + [Tutorial na CPP0x do Code::Blocks](http://cpp0x.pl/kursy/Kurs-SFML-2-x-C++/Instalacja-i-konfiguracja/Konfiguracja-SFML-2-0-Code-Blocks/464)
 
-2. Teraz mamy narzędzia i możemy zająć się pobraniem repo i dokładaniem swojego kodu:<br/>
-[Poradnik "krok po kroku"](http://kbroman.org/github_tutorial/pages/fork.html)
-
+2. Teraz mamy narzędzia i możemy zająć się pobraniem repo, skompilowaniem projektu i dokładaniem swojego kodu:<br/>
+[Poradnik "krok po kroku" o dokładaniu do repo](http://kbroman.org/github_tutorial/pages/fork.html)<br/>
+Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App`
 
 **Ważniejsze linki:**
 - [Wyjaśnienie konfiguracji SFMLa i CMake](https://github.com/SFML/SFML/wiki/Tutorial%3A-Build-your-SFML-project-with-CMake) (zrobiona, działa, ale prawdopodobnie można ulepszyć, żeby nie używać FindSFML.cmake w obu projektach osobno)
