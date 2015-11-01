@@ -3,8 +3,8 @@
 **Narzędzia**:
 + [SFML](http://www.sfml-dev.org/index.php) (jedyne niezbędne z tej listy) - biblioteka graficzna pod C++
 + [Git](https://git-scm.com/) - system kontroli wersji, dobrze mieć aplikację konsolową, żeby nie musieć zmieniać plików przez serwis Github
-+ [GNU Make](https://www.gnu.org/software/make/) - narzędzie wspomagające kompilację, wykorzystywane przez CMake
-+ [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile, automatycznie generuje zależności
++ [GNU Make](https://www.gnu.org/software/make/) - narzędzie wspomagające kompilację, tutaj jedynie pośrednie
++ [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
 
 **Jak skompilować projekt i dokładać swój kod?** _(SEKCJA DO DOKOŃCZENIA)_
 * Linux (Debian based):
