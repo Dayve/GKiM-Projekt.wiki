@@ -10,6 +10,10 @@
 + Linux:
 + Windows:
 
+**Ważniejsze linki:**
+- [Wyjaśnienie konfiguracji SFMLa i CMake](https://github.com/SFML/SFML/wiki/Tutorial%3A-Build-your-SFML-project-with-CMake) (zrobiona, działa, ale prawdopodobnie można ulepszyć, żeby używać FindSFML.cmake w obu projektach osobno)
+- [Przewodniki](https://guides.github.com/) i [info o podstawowych komendach](http://rogerdudler.github.io/git-guide/) do Git'a
+
 Jeśli ktoś czegoś nie wie to wpisuje po angielsku w Google/na StackOverflow. Komentarze w kodzie i nazwy zmiennych starałbym się pisać również po angielsku. Może się to wydawać niewygodne, ale zwiększa swobodę posługiwania się językiem i czasem wpadają nowe słówka, nie zmuszam, ale polecam.
 
 Welcome aboard<br/>
