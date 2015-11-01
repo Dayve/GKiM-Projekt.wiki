@@ -7,17 +7,24 @@
 + [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
 
 **Jak skompilować projekt i dokładać swój kod?** _(SEKCJA DO DOKOŃCZENIA)_
-* Linux (Debian based):
-  1. Instalujemy sobie narzędzia: 
+
+1. Instalujemy sobie narzędzia: 
+  * Linux:
     - SFML: `sudo apt-get install libsfml-dev`
     - Git: `sudo apt-get install git`
     - GNU Make: `sudo apt-get install make`
     - CMake: `sudo apt-get install cmake` opcjonalnie `cmake-gui`
+  * Windows:<br/>
+    - Instalujemy narzędzia (SFML, Git, GNU Make, CMake) podobnie, jak inne programy pod Windowsem, strony są podane w pierwszym paragrafie ("Narzędzia").<br/>
+    - Jeśli ktoś chce mieć więcej Linuxowych narzędzi to może pobrać [Cygwin](https://cygwin.com/).
 
-  2. Teraz mamy narzędzia i możemy zająć się pobraniem repo, żeby dokładać swój kod:<br/>
+  Konfiguracja SFMLa z niektórymi IDE i nie tylko: 
+    + [Tutorial na SFML-Dev](http://www.sfml-dev.org/tutorials/2.3/)
+    + [Tutorial na CPP0x](http://cpp0x.pl/kursy/Kurs-SFML-2-x-C++/Instalacja-i-konfiguracja/Konfiguracja-SFML-2-0-Code-Blocks/464)
+
+2. Teraz mamy narzędzia i możemy zająć się pobraniem repo i dokładaniem swojego kodu:<br/>
 [Poradnik "krok po kroku"](http://kbroman.org/github_tutorial/pages/fork.html)
-* Windows:
-  1. 
+
 
 **Ważniejsze linki:**
 - [Wyjaśnienie konfiguracji SFMLa i CMake](https://github.com/SFML/SFML/wiki/Tutorial%3A-Build-your-SFML-project-with-CMake) (zrobiona, działa, ale prawdopodobnie można ulepszyć, żeby nie używać FindSFML.cmake w obu projektach osobno)
