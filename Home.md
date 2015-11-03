@@ -68,6 +68,7 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
 **Ważniejsze linki:**
 - [Wyjaśnienie konfiguracji SFMLa i CMake](https://github.com/SFML/SFML/wiki/Tutorial%3A-Build-your-SFML-project-with-CMake) (zrobiona, działa, ale prawdopodobnie można ulepszyć, żeby nie używać FindSFML.cmake w obu projektach osobno)
 - [Przewodniki](https://guides.github.com/) oraz [podstawowe komendy](http://rogerdudler.github.io/git-guide/) do Git'a
+- [Colab na Githubie](http://code.tutsplus.com/articles/team-collaboration-with-github--net-29876)
 
 Jeśli ktoś czegoś nie wie to wpisuje po angielsku w Google/na StackOverflow. Komentarze w kodzie i nazwy zmiennych starałbym się pisać również po angielsku. Może się to wydawać niewygodne, ale zwiększa swobodę posługiwania się językiem i czasem wpadają nowe słówka. Nie zmuszam, ale polecam.
 
