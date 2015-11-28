@@ -63,7 +63,10 @@ GKiM-Projekt
 2. Teraz mamy narzędzia i możemy zająć się pobraniem repo, skompilowaniem projektu i dokładaniem swojego kodu:<br/>
 [Poradnik "krok po kroku" o dokładaniu do repo](http://kbroman.org/github_tutorial/pages/fork.html)<br/>
 Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App`.<br/>
-Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np. Hexdumpa: <br/>`hexdump output.file -v -e '"[" 3/1 "%2X ""]\n"'` <br/> (co daje wartości bajtów w formacie szesnastkowym postaci [r g b])
+Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
+  - Hexdumpa: `hexdump output.file -v -e '"[" 3/1 "%2X ""]\n"'` <br/>
+(co daje wartości bajtów w formacie szesnastkowym postaci [r g b])
+  - xxd: `xxd -b output.file` (co wypisuje binarnie pojedyncze bajty)
 
 **Ważniejsze linki:**
 - [Wyjaśnienie konfiguracji SFMLa i CMake](https://github.com/SFML/SFML/wiki/Tutorial%3A-Build-your-SFML-project-with-CMake) (zrobiona, działa, ale prawdopodobnie można ulepszyć, żeby nie używać FindSFML.cmake w obu projektach osobno)
