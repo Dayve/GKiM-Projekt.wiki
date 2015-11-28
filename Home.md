@@ -79,7 +79,17 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
 - W headerze zapisujemy ilość bloków (struktura block, 5 bajtów) w pliku. Jako headera używamy zmiennej 32-bitowej, gdyż nie ma czegoś takiego jak uint24_t (_"There is no standard 24-bit or 48-bit integer types provided by GCC or MinGW in a platform independent way"_), a 16 bitów nie wystarczy do zapisania ilości bloków dla więcej niż 27 305 px (165 x 165 px), gdyż 2 bity musimy użyć na zapisanie opcji (1)skali szarości i (2)rodzaju kodowania. Stąd mamy maksymalne ilości bloków dla: <br/> 
   + Headera 16-bitowego: (2^14 - 1) = 16 383 blocks = 81 915 B = 27 305 px (165 x 165 px)
   + Headera 32-bitowego: (2^30 - 1) = 1 073 741 823 blocks = 5 368 709 115 B = 1 789 569 705 px (42303 x 42303 px)
-
+Header wygląda więc dla little endian tak: (numery w nawiasach to kolejność bajtów/bitów, adresy rosną w prawo)
+```
+    (4)        (3)        (2)         (1)
+ 0001 1101  0000 0000  0000 0000  11 00 0000
+         ilość bloków(2)          ▲▲ ilość bloków(1)
+                                  | \
+Czyli w tym przykładzie:          |  grayscale (2^30)
+- przechodzimy na skalę szarości  |
+- używamy kodowania Byterun       codingType (2^31)
+- ilość bloków to 29
+```
 
 Jeśli ktoś czegoś nie wie to wpisuje po angielsku w Google/na StackOverflow. Komentarze w kodzie i nazwy zmiennych starałbym się pisać również po angielsku. Może się to wydawać niewygodne, ale zwiększa swobodę posługiwania się językiem i czasem wpadają nowe słówka. Nie zmuszam, ale polecam.
 
