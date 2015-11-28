@@ -82,14 +82,14 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
 
   Header wygląda więc dla little endian tak: (numery w nawiasach to kolejność bajtów/bitów, adresy rosną w prawo)
   ```
-    (4)        (3)        (2)         (1)
- 0001 1101  0000 0000  0000 0000  11 00 0000
-         ilość bloków(2)          ▲▲ ilość bloków(1)
-                                  | \
-Czyli w tym przykładzie:          |  grayscale (2^30)
-- przechodzimy na skalę szarości  |
-- używamy kodowania Byterun       codingType (2^31)
-- ilość bloków to 29
+      (4)        (3)        (2)         (1)
+   0001 1101  0000 0000  0000 0000  11 00 0000
+           ilość bloków(2)           ▲▲ ilość bloków(1)
+                                     | \
+Czyli w tym przykładzie:         |  grayscale (2^30)
+- przechodzimy na skalę szarości |
+- używamy kodowania Byterun      |
+- ilość bloków to 29           codingType (2^31)
 ```
 
 Jeśli ktoś czegoś nie wie to wpisuje po angielsku w Google/na StackOverflow. Komentarze w kodzie i nazwy zmiennych starałbym się pisać również po angielsku. Może się to wydawać niewygodne, ale zwiększa swobodę posługiwania się językiem i czasem wpadają nowe słówka. Nie zmuszam, ale polecam.
