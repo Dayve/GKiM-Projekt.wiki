@@ -80,7 +80,7 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
   + Headera 16-bitowego: `(2^14 - 1) = 16 383 blocks = 131 064 fives = 43 688 px (209 x 209 px)`
   + Headera 32-bitowego: `(2^30 - 1) = 1 073 741 823 blocks = 8 589 934 584 fives = 2 863 311 528 px (53509 x 53509 px)`
 
-  Header wygląda więc dla little endian tak: (numery w nawiasach to kolejność bajtów/bitów, adresy rosną w prawo)
+  Kolejność dwóch bitów na początku headera, oznaczających rodzaj kodowania i przechodzenie na skalę szarości jest taka sama jak podawana w argumentach przy uruchamianiu programu. Header wygląda więc dla little endian tak: (numery w nawiasach to kolejność bajtów/bitów, adresy rosną w prawo)
   ```
       (4)        (3)        (2)         (1)
    0001 1101  0000 0000  0000 0000  11 00 0000
