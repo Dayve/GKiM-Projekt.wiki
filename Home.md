@@ -77,8 +77,9 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
 **Wyjaśnienie wybranych kwestii projektu:**
 - Skalowanie wartości odbywa się w prosty sposób: wartość która normalnie mieści się w przedziale 0-255, czyli na 8 bitach jest proporcjonalnie zmniejszana ze wzoru <br/> `fiveBit = eightBit*31/255` na wartość mieszczącą się w przedziale 0-31, czyli na 5 bitach.
 - W headerze zapisujemy ilość bloków (struktura block, 5 bajtów) w pliku. Jako headera używamy zmiennej 32-bitowej, gdyż nie ma czegoś takiego jak uint24_t (_"There is no standard 24-bit or 48-bit integer types provided by GCC or MinGW in a platform independent way"_), a 16 bitów nie wystarczy do zapisania ilości bloków dla więcej niż 43 688 px (209 x 209 px), gdyż 2 bity musimy użyć na zapisanie opcji (1)skali szarości i (2)rodzaju kodowania. Stąd mamy maksymalne ilości bloków dla: <br/> 
-  + Headera 16-bitowego: (2^14 - 1) = 16 383 blocks = 131 064 fives = 43 688 px (209 x 209 px)
-  + Headera 32-bitowego: (2^30 - 1) = 1 073 741 823 blocks = 8 589 934 584 fives = 2 863 311 528 px (53509 x 53509 px)
+  + Headera 16-bitowego: `(2^14 - 1) = 16 383 blocks = 131 064 fives = 43 688 px (209 x 209 px)`
+  + Headera 32-bitowego: `(2^30 - 1) = 1 073 741 823 blocks = 8 589 934 584 fives = 2 863 311 528 px (53509 x 53509 px)`
+
 Header wygląda więc dla little endian tak: (numery w nawiasach to kolejność bajtów/bitów, adresy rosną w prawo)
 ```
     (4)        (3)        (2)         (1)
