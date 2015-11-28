@@ -67,6 +67,7 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
   - Hexdumpa: `hexdump output.file -v -e '"[" 3/1 "%2X ""]\n"'` <br/>
 (co daje wartości bajtów w formacie szesnastkowym postaci [r g b])
   - xxd: `xxd -b output.file` (co wypisuje binarnie pojedyncze bajty)
+  - Programu, którego kod wrzuciłem [tutaj](https://gist.github.com/Dayve/a78aa55caea950eafb69) (ewentualnie zmieniając ścieżkę do pliku binarnego)
 
 **Ważniejsze linki:**
 - [Wyjaśnienie konfiguracji SFMLa i CMake](https://github.com/SFML/SFML/wiki/Tutorial%3A-Build-your-SFML-project-with-CMake) (zrobiona, działa, ale prawdopodobnie można ulepszyć, żeby nie używać FindSFML.cmake w obu projektach osobno)
@@ -74,7 +75,7 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
 - [Colab na Githubie](http://code.tutsplus.com/articles/team-collaboration-with-github--net-29876)
 
 **Wyjaśnienie wybranych kwestii projektu:**
-- Skalowanie wartości odbywa się w prosty sposób: wartość która normalnie mieści się w przedziale 0-255, czyli na 8 bitach jest proporcjonalnie zmniejszana ze wzoru `fiveBit = eightBit*31/255` na wartość mieszczącą się w przedziale 0-31, czyli na 5 bitach.
+- Skalowanie wartości odbywa się w prosty sposób: wartość która normalnie mieści się w przedziale 0-255, czyli na 8 bitach jest proporcjonalnie zmniejszana ze wzoru `fiveBit = eightBit*31/255` <br/> na wartość mieszczącą się w przedziale 0-31, czyli na 5 bitach.
 - W headerze zapisujemy ilość bloków (struktura block, 5 bajtów) w pliku. Jako headera używamy zmiennej 32-bitowej, gdyż nie ma czegoś takiego jak uint24_t (_"There is no standard 24-bit or 48-bit integer types provided by GCC or MinGW in a platform independent way"_), a 16 bitów nie wystarczy do zapisania więcej niż 27 305 px (165 x 165 px), gdyż 2 bity musimy użyć na zapisanie opcji (1)skali szarości i (2)rodzaju kodowania. Stąd mamy maksymalne ilości bloków dla: <br/> 
   + Headera 16-bitowego: (2^14 - 1) = 16 383 blocks = 81 915 B = 27 305 px <br/>
   + Headera 32-bitowego: (2^30 - 1) = 1 073 741 823 blocks = 5 368 709 115 B = 1 789 569 705 px (42303 x 42303 px)
