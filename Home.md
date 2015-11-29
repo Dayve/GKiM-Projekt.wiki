@@ -83,7 +83,7 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
   Przy odczytywaniu ilość bloków może zostać obliczona, więc jej nie będziemy zapisywać.
   Header wygląda więc dla little endian przykładowo tak: (numery w nawiasach to kolejność bajtów, adresy rosną w prawo)
   ```
-      (2)        (1)        (4)        (3)      Czyli mamy w tym przykładzie:
+     (2)        (1)        (4)        (3)      Czyli mamy w tym przykładzie:
    1100 0010  1000 0010  0001 1101  0000 0000   - Obrazek 706px (szer.) x 29px (wys.)
    [szer(2)]  ▲[szer(1)] [wys (2)]  ▲[wys(1)]   - Kodowanie Byterun
                |                     |           - Zachowanie kolorów
