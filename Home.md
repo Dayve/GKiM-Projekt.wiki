@@ -47,6 +47,7 @@ GKiM-Projekt
     - Git: `sudo apt-get install git`
     - GNU Make: `sudo apt-get install make`
     - CMake: `sudo apt-get install cmake` opcjonalnie `cmake-gui`
+    w przypadku braku pakietu sudo można go doinstalować poprzez managera pakietów (wyszukać "sudo" i dodać 2 paczki, "sudo..." oraz "sudo-ldap...")
   * Windows:
     - [SFML](http://www.sfml-dev.org/download/sfml/2.3.2/)
     - [Git](https://git-for-windows.github.io/)
