@@ -81,7 +81,7 @@ Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny
   + Skala szarości na MSB drugiej w pamięci 16-bitowej częsci headera, która zawiera na pozostałych bitach wysokość obrazka
 
   Przy odczytywaniu ilość bloków może zostać obliczona, więc jej nie będziemy zapisywać.
-  Header wygląda więc dla little endian przykładowo tak: (numery w nawiasach to kolejność bajtów, adresy rosną w prawo)
+  Header wygląda więc dla little endian przykładowo tak: (numery w nawiasach to kolejność bajtów, adresy rosną w prawo, kolejność (2), (1), (4), (3) wynika z tego, że zapisujemy header do pliku po 2 bajty na raz, najpierw (1) i (2), potem (3) i (4))
   ```
      (2)        (1)        (4)        (3)      Czyli mamy w tym przykładzie:
    1100 0010  1000 0010  0001 1101  0000 0000   - Obrazek 706px (szer.) x 29px (wys.)
