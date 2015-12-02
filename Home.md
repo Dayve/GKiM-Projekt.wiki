@@ -62,9 +62,12 @@ GKiM-Projekt
     + [Tutorial na CPP0x do Code::Blocks](http://cpp0x.pl/kursy/Kurs-SFML-2-x-C++/Instalacja-i-konfiguracja/Konfiguracja-SFML-2-0-Code-Blocks/464)
 
 2. Teraz mamy narzędzia i możemy zająć się pobraniem repo, skompilowaniem projektu i dokładaniem swojego kodu:<br/>
-[Poradnik "krok po kroku" o dokładaniu do repo](http://kbroman.org/github_tutorial/pages/fork.html)<br/>
-Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App`.<br/>
-Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
+  + [Updateowanie swojego forka repo](http://stackoverflow.com/a/19506355)
+  + [Poradnik "krok po kroku" o dokładaniu do repo](http://kbroman.org/github_tutorial/pages/fork.html)
+
+  Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App`.
+
+  Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
   - xxd: `xxd -b output.file` (co wypisuje binarnie pojedyncze bajty)
   - Programu, którego kod wrzuciłem [tutaj](https://gist.github.com/Dayve/a78aa55caea950eafb69) (ewentualnie zmieniając ścieżkę do pliku binarnego)
 
