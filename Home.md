@@ -36,7 +36,7 @@ GKiM-Projekt
 (output: tree)
 ```
 - **bin** _(nie uwzględniony w repo, dopisany w .gitignore)_  - Będzie zawierał pliki wygenerowane przez cmake i make (m.in. plik wykonywalny).
-- **data** _(nie uwzględniony w repo, dopisany w .gitignore)_ - Będzie zawierał pliki do przerobienia/wynikowe.
+- **data** _(uwzględniony tylko w "BMP to File", zawiera przykładowe BMPki, dopisany w .gitignore)_ - Będzie zawierał pliki do przerobienia/wynikowe.
 - **src** - On i jego podfoldery będą zawierać kod (czy będzie potrzebny/sensowny układ "folder na klasę" nie jestem pewien, możliwe, że nie, ale nagłówkowych i źródłowych raczej nie ma sensu rozdzielać)
 
 **Jak skompilować projekt i dokładać swój kod?**
@@ -65,9 +65,9 @@ GKiM-Projekt
   + [Updateowanie swojego forka repo](http://stackoverflow.com/a/19506355)
   + [Poradnik "krok po kroku" o dokładaniu do repo](http://kbroman.org/github_tutorial/pages/fork.html)
 
-  Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App`.
+  Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App` (jeśli nie zapewnimy parametrów to wyświetli ona prawidłowy format komendy i zakończy działanie).
 
-  Gdy podamy jej jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
+  Gdy podamy aplikacji zamieniającej BMP na plik binarny jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
   - xxd: `xxd -b output.file` (co wypisuje binarnie pojedyncze bajty)
   - Programu, którego kod wrzuciłem [tutaj](https://gist.github.com/Dayve/a78aa55caea950eafb69) (ewentualnie zmieniając ścieżkę do pliku binarnego)
 
