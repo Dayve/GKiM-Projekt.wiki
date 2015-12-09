@@ -9,30 +9,45 @@
 **Układ plików i folderów na dysku:**
 ```
 GKiM-Projekt
-├── cmake_modules
-│   └── FindSFML.cmake
 ├── BMP to File
 │   ├── bin
 │   ├── data
-│   │   └── testfile.bmp
+│   │   ├── output.file
+│   │   ├── some_input_file.bmp
 │   └── src
-│       ├── Class1
-│       │   ├── class1.cpp
-│       │   └── class1.hpp
+│       ├── ArithmeticCoder
+│       │   ├── ArithmeticCoder.cpp
+│       │   └── ArithmeticCoder.hpp
 │       ├── CMakeLists.txt
+│       ├── ImageWrapper
+│       │   ├── ImageWrapper.cpp
+│       │   └── ImageWrapper.hpp
 │       └── Main
 │           └── main.cpp
-└── File to BMP
-    ├── bin
-    ├── data
-    │   └── input.file
-    └── src
-        ├── Class2
-        │   ├── class2.cpp
-        │   └── class2.hpp
-        ├── CMakeLists.txt
-        └── Main
-            └── main.cpp
+├── CMake_config
+│   ├── ConfigSFML.cmake
+│   └── FindSFML.cmake
+├── File to BMP
+│   ├── bin
+│   ├── data
+│   │   ├── output.file
+│   │   └── result.bmp
+│   └── src
+│       ├── CMakeLists.txt
+│       ├── FileWrapper
+│       │   ├── FileWrapper.cpp
+│       │   └── FileWrapper.hpp
+│       └── Main
+│           └── main.cpp
+├── README.md
+└── SharedCode
+    ├── BinaryFile
+    │   ├── BinaryFile.cpp
+    │   └── BinaryFile.hpp
+    └── Block
+        ├── Block.cpp
+        └── Block.hpp
+
 (output: tree)
 ```
 - **bin** _(nie uwzględniony w repo, dopisany w .gitignore)_  - Będzie zawierał pliki wygenerowane przez cmake i make (m.in. plik wykonywalny).
@@ -65,9 +80,9 @@ GKiM-Projekt
   + [Updateowanie swojego forka repo](http://stackoverflow.com/a/19506355)
   + [Poradnik "krok po kroku" o dokładaniu do repo](http://kbroman.org/github_tutorial/pages/fork.html)
 
-  Żeby skompilować kod, przechodzimy do katalogu `bin` w którymś z dwóch podkatalogów i uruchamiamy CMake, żeby wygenerować makefile: `cmake ../src`. Następnie kompilujemy kod: `make` i możemy już uruchomić apkę: `./App` (jeśli nie zapewnimy parametrów to wyświetli ona prawidłowy format komendy i zakończy działanie).
+  Kompilacja: [Readme](https://github.com/Dayve/GKiM-Projekt/blob/master/README.md)
 
-  Gdy podamy aplikacji zamieniającej BMP na plik binarny jakiś mały plik (podajemy ścieżkę do pliku, w bieżącym układzie folderów będzie to np: `./App ../data/small.bmp 1 0`), powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
+  Gdy podamy aplikacji zamieniającej BMP na plik binarny jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
   - xxd: `xxd -b ../data/output.file` (co wypisuje binarnie pojedyncze bajty)
   - Programu, którego kod wrzuciłem [tutaj](https://gist.github.com/Dayve/a78aa55caea950eafb69) (ewentualnie zmieniając ścieżkę do pliku binarnego)
 
