@@ -108,6 +108,3 @@ GKiM-Projekt
   ```
 
 Jeśli ktoś czegoś nie wie to wpisuje po angielsku w Google/na StackOverflow. Komentarze w kodzie i nazwy zmiennych starałbym się pisać również po angielsku. Może się to wydawać niewygodne, ale zwiększa swobodę posługiwania się językiem i czasem wpadają nowe słówka. Nie zmuszam, ale polecam.
-
-Welcome aboard<br/>
-Dayve
