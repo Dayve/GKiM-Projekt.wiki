@@ -6,18 +6,16 @@
 + [GNU Make](https://www.gnu.org/software/make/) - narzędzie wspomagające kompilację, tutaj jedynie pośrednie
 + [CMake](https://cmake.org/) - narzędzie do tworzenia plików makefile (na których działa GNU Make) automatycznie generuje zależności
 
-**Układ plików i folderów na dysku:**
+**Standardowy układ plików i folderów na dysku:**
 ```
 GKiM-Projekt
+.
 ├── BMP to File
 │   ├── bin
 │   ├── data
-│   │   ├── output.file
-│   │   ├── some_input_file.bmp
+│   │   ├── kappa.bmp      (PLIK WEJŚCIOWY)
+│   │   ├── output.file    (PLIK WYJŚCIOWY - skompresowana postać obrazka z BMP)
 │   └── src
-│       ├── ArithmeticCoder
-│       │   ├── ArithmeticCoder.cpp
-│       │   └── ArithmeticCoder.hpp
 │       ├── CMakeLists.txt
 │       ├── ImageWrapper
 │       │   ├── ImageWrapper.cpp
@@ -30,8 +28,8 @@ GKiM-Projekt
 ├── File to BMP
 │   ├── bin
 │   ├── data
-│   │   ├── output.file
-│   │   └── result.bmp
+│   │   ├── output.file    (PLIK WEJŚCIOWY, skopiowany z "BMP to file/data")
+│   │   └── result.bmp     (PLIK WYJŚCIOWY, BMP utworzony na podstawie danych z powyższego pliku binarnego)
 │   └── src
 │       ├── CMakeLists.txt
 │       ├── FileWrapper
@@ -44,9 +42,12 @@ GKiM-Projekt
     ├── BinaryFile
     │   ├── BinaryFile.cpp
     │   └── BinaryFile.hpp
-    └── Block
-        ├── Block.cpp
-        └── Block.hpp
+    ├── Block
+    │   ├── Block.cpp
+    │   └── Block.hpp
+    └── ByteRun
+        ├── ByteRun.cpp
+        └── ByteRun.hpp
 
 (output: tree)
 ```
@@ -70,7 +71,7 @@ GKiM-Projekt
     - [CMake](https://cmake.org/download/)
     - Dodatkowo:
       + Jeśli ktoś chce mieć więcej Linuxowych narzędzi to może pobrać [Cygwin](https://cygwin.com/).
-      + Istnieje też [apka z GUI dla Windowsa](https://desktop.github.com/)
+      + Istnieje też [apka Githuba z GUI dla Windowsa](https://desktop.github.com/)
 
   Konfiguracja SFMLa z niektórymi IDE i nie tylko: 
     + [Tutorial na SFML-Dev](http://www.sfml-dev.org/tutorials/2.3/)
