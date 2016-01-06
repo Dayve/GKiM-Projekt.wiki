@@ -12,3 +12,14 @@
 **Przydział pracy:**
   - Kodowanie arytmetyczne: kodowanie: [Dawid](https://github.com/Dayve), dekodowanie: [Bartek](https://github.com/mistraali)
   - Kodowanie Byterun: kodowanie: [Paweł](https://github.com/pawelp022), dekodowanie: [Tomek](https://github.com/BladeRunn3r)
+
+**Jeśli przydziały nie są wystarczająco jasne:**
+- [x] ExportFromImg(...):<br/>
+BMP ==[skalowanie wartości z proporcji]==> 5-bitowe wartości w pliku binarnym
+- [x] ImportFromFile(...):<br/>
+5bitowe wartości w binarnym ==[skalowanie wartości z proporcji]==> BMP
+
+- [ ] ExportFromImg_coding(...):  (Byterun: [Paweł](https://github.com/pawelp022), Kodowanie Arytmetyczne: [Dawid](https://github.com/Dayve))<br/>
+BMP ==[algorytm: Byterun (kodowanie) lub Kodowanie Arytmetyczne]==> Sekwencja generowana przez Byterun lub Kodowanie Arytmetyczne w pliku binarnym
+- [ ] ImportFromFile_coding(...):  (Byterun: [Tomek](https://github.com/BladeRunn3r), De-kodowanie Arytmetyczne: [Bartek](https://github.com/mistraali))<br/>
+Sekwencja generowana przez Byterun lub Kodowanie Arytmetyczne w pliku binarnym ==[algorytm: Byterun (dekodowanie) lub De-kodowanie Arytmetyczne]==> BMP
