@@ -26,7 +26,7 @@ sf::Image (ładowanie BMP w [BMP to File/ImageWrapper::Load](https://github.com/
 &nbsp;&nbsp; _Schematycznie:_<br/>
 5bitowe wartości w binarnym ==[skalowanie wartości z proporcji]==> BMP<br/>
 &nbsp;&nbsp; _W kodzie:_<br/>
-std::ofstream ==> std::vector\<sf::Uint8\> (zapis BMP z wartości w tym vectorze w [File to BMP/FileWrapper::ExportBMP](https://github.com/Dayve/GKiM-Projekt/blob/master/File%20to%20BMP/src/FileWrapper/FileWrapper.cpp#L21))<br/>
+std::ifstream ==> std::vector\<sf::Uint8\> (zapis BMP z wartości w tym vectorze w [File to BMP/FileWrapper::ExportBMP](https://github.com/Dayve/GKiM-Projekt/blob/master/File%20to%20BMP/src/FileWrapper/FileWrapper.cpp#L21))<br/>
 &nbsp;&nbsp; _Wywołanie w:_<br/>
 [File to BMP/FileWrapper::Load](https://github.com/Dayve/GKiM-Projekt/blob/master/File%20to%20BMP/src/FileWrapper/FileWrapper.cpp#L10)
 
