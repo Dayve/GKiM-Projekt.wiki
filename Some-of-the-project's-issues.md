@@ -19,6 +19,9 @@ Trzeba pamiętać, że oba kodowania korzystają z serii wartości już przeskal
   ```
 - **Docelowy wygląd pliku binarnego:**
   + **Dla kodowania arytmetycznego:**<br/>
-  Header, 32 bity, a po nim seria liczb zmiennoprzecinkowych (po 32 bity).
+  To kodowanie działa na zasadzie przedziałów prawdopodobieństwa, tak więc wymaga mnożenia przez siebie małych liczb zmiennoprzecinkowych. Przyjmujemy równe prawdopodobieństwa dla wszystkich wartości (0-31) równe 1/32 (0.03125), stąd musimy ustalić ile razy możemy przemnożyć przez siebie tą wartość, zanim przekroczymy granicę dokładności typu float. Wynik [tego programu](https://gist.github.com/Dayve/85a770f07bcfbd9541f8) i zapoznanie się z [artykułem o binary32](https://en.wikipedia.org/wiki/Single-precision_floating-point_format) ułatwia zauważenie limitu, wynoszącego 24 mnożenia. Plik wynikowy będzie wyglądał w następujący sposób:<br/>
+  _Header, 32 bity, a po nim seria liczb zmiennoprzecinkowych (po 32 bity)._
+
   + **Dla kodowania Byterun:**<br/>
-  Header, 32 bity, a po nim seria powtarzających się:<br/> n (ilość, 1 bajt) i B (1 bajt) lub B1,...,Bn+1 (n+1 bajtów),<br/>gdzie B jest/są przeskalowane na mieszczące się na 5 bitach, ale zapisane nadal na ośmiu.
+  Byterun działa na zasadzie zliczania wystąpień (n) powtarzających się wartości (B), bądź serii różnych wartości (B1,...,Bn+1). Plik wynikowy będzie zatem wyglądał w następujący sposób:<br/>
+  _Header, 32 bity, a po nim seria powtarzających się:<br/> n (ilość, 1 bajt) i B (1 bajt) lub B1,...,Bn+1 (n+1 bajtów),_<br/>gdzie B jest/są przeskalowane na mieszczące się na 5 bitach, ale zapisane nadal na ośmiu.
