@@ -83,7 +83,7 @@ GKiM-Projekt
 
   Kompilacja: [Readme](https://github.com/Dayve/GKiM-Projekt/blob/master/README.md)
 
-  Gdy podamy aplikacji zamieniającej BMP na plik binarny jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
+  Gdy podamy aplikacji zamieniającej BMP na plik binarny (w wersji wykonującej tylko skalowanie na 5 bitów) jakiś mały plik, powiedzmy 4x4 px to wygenerowany plik (binarny) można obejrzeć używając np:
   - xxd: `xxd -b ../data/output.file` (co wypisuje binarnie pojedyncze bajty)
   - Programu, którego kod wrzuciłem [tutaj](https://gist.github.com/Dayve/a78aa55caea950eafb69) (ewentualnie zmieniając ścieżkę do pliku binarnego)
 
