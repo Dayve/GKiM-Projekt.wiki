@@ -19,7 +19,8 @@ Trzeba pamiętać, że oba kodowania korzystają z serii wartości już przeskal
   ```
 - **Docelowy wygląd pliku binarnego:**
   + **Dla kodowania arytmetycznego:**<br/>
-  To kodowanie działa na zasadzie przedziałów prawdopodobieństwa, tak więc wymaga mnożenia przez siebie małych liczb zmiennoprzecinkowych. Przyjmujemy równe prawdopodobieństwa dla wszystkich wartości (0-31) równe 1/32 (0.03125), stąd musimy ustalić ile razy możemy przemnożyć przez siebie tą wartość, zanim przekroczymy granicę dokładności typu float. Wynik [tego programu](https://gist.github.com/Dayve/85a770f07bcfbd9541f8) i zapoznanie się z [artykułem o binary32](https://en.wikipedia.org/wiki/Single-precision_floating-point_format) ułatwia zauważenie limitu, wynoszącego 24 mnożenia. Plik wynikowy będzie wyglądał w następujący sposób:<br/>
+  To kodowanie działa na zasadzie przedziałów prawdopodobieństwa, tak więc wymaga mnożenia przez siebie małych liczb zmiennoprzecinkowych. Przyjmujemy równe prawdopodobieństwa dla wszystkich wartości (0-31) równe 1/32 (0.03125), stąd musimy ustalić ile razy możemy przemnożyć przez siebie tą wartość, zanim przekroczymy granicę dokładności typu float. Wynik [tego programu](https://gist.github.com/Dayve/85a770f07bcfbd9541f8) i zapoznanie się z [artykułem o binary32](https://en.wikipedia.org/wiki/Single-precision_floating-point_format) ułatwia zauważenie limitu, wynoszącego 24 mnożenia. <br/>
+  Okazuje się jednak, że takie wnioskowanie ma sens tylko dla serii wartości 0. W innym wypadku (czyli też w praktyce) limit będzie wynosił 3 mnożenia. Wartość tą ustaliłem na podstawie testów, analityczne jej uzasadnienie pozostaje do zrobienia. Plik wynikowy będzie wyglądał w następujący sposób:<br/>
   _Header, 32 bity, a po nim seria liczb zmiennoprzecinkowych (po 32 bity)._
 
   + **Dla kodowania Byterun:**<br/>
