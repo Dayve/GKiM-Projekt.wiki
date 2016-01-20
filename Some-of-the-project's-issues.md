@@ -4,18 +4,22 @@ Odbywa się w prosty sposób: wartość która normalnie mieści się w przedzia
 Trzeba pamiętać, że oba kodowania korzystają z serii wartości już przeskalowanych, chociaż w przypadku Byteruna jest to jedynie uproszczenie, bo zapisywane są one nadal na 8 bitach.
 
 - **Header:**
-  + Rozmiar: 32 bity
-  + Rodzaj kodowania na MSB (najbardziej znaczącym bicie) pierwszej w pamięci 16-bitowej częsci headera, która zawiera na pozostałych bitach szerokość obrazka
-  + Skala szarości na MSB drugiej w pamięci 16-bitowej częsci headera, która zawiera na pozostałych bitach wysokość obrazka
+  + Rozmiar: 40 bitów
+  + 16-bitów na szerokość obrazka
+  + 16-bitów na wysokość obrazka
+  + Skala szarości (1 bit: 0 zachowanie kolorów, 1 przejście na odcienie szarości) na MSB bajtu (5), numer metody na pozostałych jego bitach (0 kodowanie arytmetyczne, 1 Byterun, 2 skalowanie na wartości 5-bitowe)
 
   Przy odczytywaniu ilość bloków może zostać obliczona, więc jej nie będziemy zapisywać.
-  Header wygląda więc dla little endian przykładowo tak: (numery w nawiasach to kolejność bajtów, adresy rosną w prawo, kolejność (2), (1), (4), (3) wynika z tego, że zapisujemy header do pliku po 2 bajty na raz, najpierw (1) i (2), potem (3) i (4))
+  Header wygląda więc dla **little endian** przykładowo tak: (numery w nawiasach to kolejność bajtów, adresy rosną w prawo, kolejność (2), (1), (4), (3), (5) wynika z tego, że zapisujemy header do pliku po 2 bajty na raz, najpierw (1) i (2), potem (3) i (4), na końcu (5))
   ```
-     (2)        (1)        (4)        (3)      Czyli mamy w tym przykładzie:
-   1100 0010  1000 0010  0001 1101  0000 0000   - Obrazek 706px (szer.) x 29px (wys.)
-   [szer(2)]  ▲[szer(1)] [wys (2)]  ▲[wys(1)]   - Kodowanie Byterun
-               |                     |           - Zachowanie kolorów
-           codingType            grayscale
+     (2)        (1)        (4)        (3)        (5)
+ 1100 0010  0000 0010  0001 1101  0000 0000  1000 0001
+ [szer(2)]  [szer(1)]  [wys (2)]  [wys (1)]  [ Metoda]
+
+ Czyli mamy w tym przykładzie:
+ - Obrazek 706px (szer.) x 29px (wys.)
+ - Kodowanie Byterun
+ - Przejście na odcienie szarości                                              
   ```
 - **Docelowy wygląd pliku binarnego:**
   + **Dla kodowania arytmetycznego:**<br/>
