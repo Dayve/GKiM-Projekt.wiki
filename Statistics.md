@@ -2,7 +2,7 @@
 
 **Jak dobrą uzyskujemy kompresję?**<br/>
   Poniżej podaję rozdzielczości, rozmiary i procentowy stosunek rozmiarów wejściowy/wynikowy.
-  Obrazki do testowania (24-bit BMPs):
+  Testowane obrazki: (24-bit BMPs)
   + Losowe kolory pixeli, 256x256 px, 196.7 kB:
     + Kodowanie arytmetyczne: 157.3 kB (125%) ; 52.4kB (375%) (grayscale)
     + Byterun: 197.0 kB (99%) ; 68.4 kB (288%) (grayscale)
