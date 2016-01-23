@@ -47,7 +47,7 @@ Lub:<br/>
 &nbsp; &nbsp; gdzie R G B są przeskalowane na mieszczące się na 5 bitach, ale zapisane nadal na ośmiu.
 
 - **Statystyki - jak dobra jest kompresja:**<br/>
-  Poniżej podaję rozdzielczości, rozmiary i procentowy stopień kompresji (im więcej tym lepiej).
+  Poniżej podaję rozdzielczości, rozmiary i procentowy stosunek rozmiarów wejściowy/wynikowy.
   Obrazki do testowania (24-bit BMPs):
   + Losowe kolory pixeli, 256x256 px, 196.7 kB:
     + Kodowanie arytmetyczne: 157.3 kB (125%) ; 52.4kB (375%) (grayscale)
